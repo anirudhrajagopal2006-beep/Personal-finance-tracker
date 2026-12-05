@@ -19,8 +19,6 @@ This project helps users manage and understand their personal finances through a
 - Organize transaction information
 - Analyze financial data using visualizations
 
-*Only keep the features above that your application actually supports.*
-
 ## Installation and Setup
 
 1. Clone or download this repository.
@@ -52,3 +50,7 @@ This project was developed while learning Python and Streamlit, with reference t
 ## Author
 
 GitHub: https://github.com/anirudhrajagopal2006-beep
+
+## Screenshots
+
+![Personal Finance Tracker](screenshots/finance-tracker.png)
