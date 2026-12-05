@@ -1,1 +1,5 @@
-{"Uncategorized": [], "bank fee": ["UBER AE"]}
+{
+    "Uncategorized": [],
+    "Transport": ["UBER AE"],
+    "Bank Fees": ["ADCB BANK FEE"]
+}
